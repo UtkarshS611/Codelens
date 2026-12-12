@@ -4,7 +4,7 @@ import Hero from "@/components/landing/Hero";
 export default function page() {
   return (
     <main>
-      <div className="px-6 sm:px-8 md:px-12 lg:px-24 xl:px-52">
+      <div>
         <Header />
         <Hero />
       </div>

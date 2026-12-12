@@ -7,7 +7,6 @@ import {
   Roboto,
   JetBrains_Mono,
 } from "next/font/google";
-import { ThemeProvider } from "@/components/ui/theme-provider";
 
 const display = Fjalla_One({
   subsets: ["latin"],
@@ -39,18 +38,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={cn("h-full antialiased", display.variable, mono.variable, roboto.variable)}
+      className={cn("h-full antialiased dark", display.variable, mono.variable, roboto.variable)}
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
           {children}
-        </ThemeProvider>
       </body>
     </html>
   );
